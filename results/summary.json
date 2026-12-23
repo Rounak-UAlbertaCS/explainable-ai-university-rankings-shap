@@ -1,0 +1,23 @@
+{
+  "universities": 16,
+  "features": 39,
+  "baseline_mae": 16.383333333333333,
+  "totals": {
+    "mae": 8.761936259920631,
+    "spearman": 0.8441176470588234,
+    "model_p": 0.004975124378109453,
+    "features_beating_luck": 0,
+    "features_with_uncorrected_p_below_5pct": 4
+  },
+  "per_student": {
+    "mae": 13.286166914682541,
+    "spearman": 0.7441176470588236,
+    "model_p": 0.004975124378109453,
+    "features_beating_luck": 0,
+    "features_with_uncorrected_p_below_5pct": 2
+  },
+  "size_only": {
+    "mae": 7.649481026785714,
+    "spearman": 0.7441176470588236
+  }
+}
