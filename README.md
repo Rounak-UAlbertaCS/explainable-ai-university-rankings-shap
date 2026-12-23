@@ -59,7 +59,7 @@ python -m pytest
 ## Data
 
 `data/nirf_management_2022.csv` holds figures that the institutes published for the
-[NIRF India Rankings 2022](https://www.nirfindia.org/2022/ManagementRanking.html), Management category. My MBA project group
+[NIRF India Rankings 2022](https://www.nirfindia.org/Rankings/2022/ManagementRanking.html), Management category. My MBA project group
 collected them by hand from the public reports. One entry error is repaired in the code: a library budget that was a copy of the
 salary bill.
 
